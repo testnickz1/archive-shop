@@ -72,9 +72,7 @@ export default function LoginPage() {
       </form>
       
       <div style={{ marginTop: '30px', padding: '15px', background: '#f5f5f5', borderRadius: '4px' }}>
-        <p style={{ marginBottom: '10px' }}><strong>Test credentials:</strong></p>
         <p>👑 <strong>Admin:</strong> admin / admin123</p>
-        <p>👤 <strong>User:</strong> user / user123</p>
       </div>
       
       <p style={{ textAlign: 'center', marginTop: '20px' }}>
